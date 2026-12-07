@@ -1,0 +1,3 @@
+# Version 1.1.5
+
+- Improved CPU compatibility, extending support to older processor generations.
