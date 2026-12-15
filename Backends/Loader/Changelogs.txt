@@ -1,1 +1,6 @@
+# Version 1.0.1
+- Added AK-47 Recoil Control System (Combat -> Recoil)
+- Updated CS2 offsets to Build 14201
+
 # Version 1.0.0
+- Initial release
