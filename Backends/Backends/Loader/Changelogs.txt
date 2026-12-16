@@ -1,0 +1,8 @@
+# Version 1.0.1
+- Added AK-47 Recoil Control System (Combat -> Recoil)
+- Added Triggerbot with Hitbox selection & Single-Tap accuracy (Combat -> Triggerbot)
+- Added Grenade Helper with 12-map lineup database (Visuals -> World)
+- Updated CS2 offsets to Build 14201
+
+# Version 1.0.0
+- Initial release
